@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qadeer & Kaneez Fatima | Walima</title>
+<meta name="theme-color" content="#6d414b">
+<meta name="description" content="With joy and gratitude, you are invited to the Dawat-e-Walima of Qadeer and Kaneez Fatima.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+  --rose:#b98d91;
+  --deep:#623b45;
+  --ink:#54343c;
+  --gold:#b18a58;
+  --paper:#fff9f6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:#eadadd;color:var(--ink);
+ font-family:'Cormorant Garamond',serif;
+}
+button,a{ -webkit-tap-highlight-color:transparent }
+.hero{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:35px 16px;
+ background:
+ radial-gradient(ellipse at top,#fff8f3 0%,transparent 65%),
+ linear-gradient(145deg,#e6cdd0,#f8e9e4,#d6b7bc);
+}
+.invite{
+ position:relative;max-width:690px;width:100%;
+ text-align:center;padding:55px 28px 48px;
+ background:rgba(255,250,247,.91);
+ border:1px solid #c9a5a2;
+ outline:5px double rgba(177,138,88,.55);
+ outline-offset:-12px;
+ box-shadow:0 25px 65px #70434a30;
+ overflow:hidden;
+}
+.invite:before,.invite:after{
+ content:"❀";position:absolute;color:#b58b8c;
+ font-size:90px;opacity:.20;
+}
+.invite:before{top:0;left:5px}
+.invite:after{bottom:0;right:5px}
+.small{
+ letter-spacing:3px;text-transform:uppercase;
+ font-size:12px;color:#98715e;
+}
+.bismillah{font-size:19px;margin:15px 0 26px}
+.names{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(54px,11vw,83px);
+ color:var(--deep);line-height:1.15;margin:18px 0;
+}
+.amp{font-family:'Playfair Display';font-size:22px;color:var(--gold)}
+.flower{font-size:34px;color:#ad777d;margin:10px}
+.intro{font-size:20px;line-height:1.5;max-width:490px;margin:22px auto}
+.date{
+ font-family:'Playfair Display',serif;
+ font-size:25px;color:var(--deep);margin:24px 0 8px;
+}
+.time{font-size:19px;letter-spacing:2px}
+.scroll{margin-top:35px;font-size:13px;letter-spacing:2px;color:#997477}
+.section{
+ max-width:760px;margin:35px auto;padding:35px 22px;
+ text-align:center;background:var(--paper);
+ border:1px solid #d8b9b8;
+ box-shadow:0 12px 35px #623b4514;
+}
+h2{
+ font-family:'Playfair Display',serif;
+ font-weight:500;font-size:27px;color:var(--deep);
+}
+.line{width:65px;height:1px;background:var(--gold);margin:17px auto}
+.detail{font-size:21px;line-height:1.55}
+.venue{font-size:24px;color:var(--deep);font-weight:600}
+.countdown{
+ display:flex;justify-content:center;gap:12px;
+ flex-wrap:wrap;margin:25px auto;
+}
+.unit{
+ background:#f4e6e3;border:1px solid #dec4c0;
+ min-width:75px;padding:13px 9px;
+}
+.unit strong{display:block;font-size:29px;color:var(--deep)}
+.unit span{font-size:12px;letter-spacing:1px}
+.actions{
+ display:flex;flex-wrap:wrap;gap:12px;
+ justify-content:center;margin-top:25px;
+}
+.btn{
+ display:inline-block;text-decoration:none;
+ background:var(--deep);color:white;
+ padding:14px 21px;border:1px solid var(--deep);
+ font-family:inherit;font-size:17px;
+ transition:.2s;
+}
+.btn:hover{background:#875963;transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--deep)}
+footer{
+ text-align:center;padding:35px 15px 45px;
+ font-size:18px;color:#79515a;
+}
+@media(max-width:480px){
+ .invite{padding:55px 20px}
+ .section{margin:22px 12px;padding:30px 17px}
+ .detail{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="invite">
+  <div class="small">In the name of Allah</div>
+  <div class="bismillah">The Most Beneficent & Merciful</div>
+  <div class="flower">❀</div>
+  <p class="small">Together with their families</p>
+  <h1 class="names">Qadeer</h1>
+  <div class="amp">With</div>
+  <h1 class="names">Kaneez Fatima</h1>
+  <p class="intro">
+   With immense pleasure and gratitude,
+   we request the honour of your presence
+   at the joyous occasion of their
+   <strong>Dawat-e-Walima.</strong>
+  </p>
+  <div class="flower">❀</div>
+  <div class="date">Wednesday, 16 December 2026</div>
+  <div class="time">7:30 PM – 10:00 PM</div>
+  <div class="scroll">PLEASE SCROLL TO EXPLORE ↓</div>
+ </div>
+</header>
+
+<section class="section">
+ <div class="small">Save the date</div>
+ <h2>Counting the Moments</h2>
+ <div class="line"></div>
+ <div class="countdown">
+  <div class="unit"><strong id="days">00</strong><span>DAYS</span></div>
+  <div class="unit"><strong id="hours">00</strong><span>HOURS</span></div>
+  <div class="unit"><strong id="minutes">00</strong><span>MINUTES</span></div>
+  <div class="unit"><strong id="seconds">00</strong><span>SECONDS</span></div>
+ </div>
+ <p class="detail">We look forward to celebrating this beautiful occasion with you.</p>
+</section>
+
+<section class="section">
+ <div class="small">The celebration</div>
+ <h2>Dawat-e-Walima</h2>
+ <div class="line"></div>
+ <p class="venue">Reception-Cum-Dinner</p>
+ <p class="detail">
+  Wednesday<br>
+  16 December 2026<br>
+  7:30 PM to 10:00 PM
+ </p>
+ <div class="flower">❀</div>
+ <p class="small">WITH BEST COMPLIMENTS FROM</p>
+ <p class="detail"><strong>Sheikh Family, Relatives & Friends</strong></p>
+</section>
+
+<section class="section">
+ <div class="small">We welcome you</div>
+ <h2>Venue & Location</h2>
+ <div class="line"></div>
+ <p class="venue">SSM Banquet Hall</p>
+ <p class="detail">
+  413, Takkra Road, Sector 21,<br>
+  Nearby Kokan Food Service,<br>
+  Station Road, Panvel,<br>
+  Navi Mumbai, Maharashtra 410206
+ </p>
+ <div class="actions">
+  <a class="btn" target="_blank" rel="noopener"
+   href="https://www.google.com/maps/search/?api=1&query=SSM+Banquet+Hall+413+Takkra+Road+Sector+21+Panvel+Navi+Mumbai+410206">
+   Get Directions ↗
+  </a>
+ </div>
+</section>
+
+<section class="section">
+ <div class="small">Kindly respond</div>
+ <h2>RSVP</h2>
+ <div class="line"></div>
+ <p class="detail">Your presence and prayers will make our celebration even more special.</p>
+ <div class="actions">
+  <a class="btn" target="_blank" rel="noopener"
+   href="https://wa.me/918452829888?text=Assalamualaikum%2C%20I%20would%20like%20to%20RSVP%20for%20Qadeer%20%26%20Kaneez%20Fatima%27s%20Dawat-e-Walima%20on%2016%20December%202026.">
+   RSVP on WhatsApp ♡
+  </a>
+  <button class="btn alt" onclick="addCalendar()">Add to Calendar +</button>
+ </div>
+</section>
+
+<footer>
+ <div class="flower">❀</div>
+ With love, duas & blessings<br>
+ <strong>Qadeer & Kaneez Fatima</strong><br><br>
+ <span class="small">MAY ALLAH BLESS THIS UNION</span>
+</footer>
+
+<script>
+const eventDate = new Date("2026-12-16T19:30:00+05:30").getTime();
+
+function updateCountdown(){
+ const now = Date.now();
+ let diff = eventDate-now;
+ if(diff<=0){
+  ["days","hours","minutes","seconds"].forEach(id=>
+   document.getElementById(id).textContent="00");
+  return;
+ }
+ const values={
+  days:Math.floor(diff/86400000),
+  hours:Math.floor(diff%86400000/3600000),
+  minutes:Math.floor(diff%3600000/60000),
+  seconds:Math.floor(diff%60000/1000)
+ };
+ Object.keys(values).forEach(id=>{
+  document.getElementById(id).textContent=
+   String(values[id]).padStart(2,"0");
+ });
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+function addCalendar(){
+ const start="20261216T140000Z";
+ const end="20261216T163000Z";
+ const ics=[
+ "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Qadeer Walima//EN",
+ "BEGIN:VEVENT","UID:qadeer-walima-20261216@example.com",
+ "DTSTAMP:20261129T000000Z",
+ "DTSTART:"+start,"DTEND:"+end,
+ "SUMMARY:Dawat-e-Walima - Qadeer & Kaneez Fatima",
+ "LOCATION:SSM Banquet Hall, Panvel, Navi Mumbai",
+ "DESCRIPTION:Reception-Cum-Dinner, 7:30 PM to 10:00 PM",
+ "END:VEVENT","END:VCALENDAR"
+ ].join("\r\n");
+ const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+ a.href=url;a.download="Qadeer-Walima.ics";
+ a.click();URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
